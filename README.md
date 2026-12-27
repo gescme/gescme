@@ -31,4 +31,4 @@ The goal is to build systems that are easier to understand, maintain, troublesho
 ---
 
 ### <ins>Support my work</ins> 
-`https://buymeacoffee.com/gesc00`
+`https://buymeacoffee.com/gesc`
